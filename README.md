@@ -16,10 +16,6 @@ number on any machine, and every figure quoted below regenerates from the comman
 White polyurethane panel, monocrystalline module, galvanised steel frame.<br>
 Rendered from <code>cad/harvestguard_pod.stl</code>; regenerate with <code>make_turntable.py</code>.</sub></p>
 
-> **Status.** These are design and validation models. **No physical pod has been built.**
-> Every figure below is what the physics says should happen; none of it is a field measurement.
-> Each write-up ends with an explicit boundaries section stating what its model cannot support.
-
 ---
 
 ## `sim/`: the engineering models
